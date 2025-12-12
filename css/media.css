@@ -1,0 +1,76 @@
+@media screen and (min-width: 576px) {
+}
+
+@media screen and (min-width: 768px) {
+  nav .container .brand-logo .brand-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 11px;
+  }
+
+  nav .container .brand-logo .brand-content h1 {
+    font-size: 24px;
+  }
+  nav .container .brand-logo .brand-content p {
+    font-size: 12px;
+    font-weight: 500;
+  }
+
+  nav .container .nav-btns .add-btn {
+    border-radius: 11px;
+    font-weight: 600;
+    font-size: 15px;
+  }
+  nav .container .nav-btns .add-btn i {
+    font-size: 16px;
+  }
+
+  .profile-img {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+  }
+
+  main section .container .item p {
+    font-size: 12px;
+  }
+
+  main section .container .item .counter {
+    font-size: 24px;
+  }
+
+  main section .container .item1 .total-icon,
+  main section .container .item2 .fav-icon,
+  main section .container .item3 .emergency-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+  }
+
+  main div .container .contacts-info .search h2 {
+    font-size: 30px;
+  }
+}
+
+@media screen and (min-width: 992px) {
+}
+
+@media screen and (min-width: 1200px) {
+  main .contact .container .fav-emergency .fav .inner-fav h2,
+  main .contact .container .fav-emergency .emergency .inner-emg h2 {
+    font-size: 16px;
+  }
+
+  main .contact .container .fav-emergency .fav .inner-fav p,
+  main .contact .container .fav-emergency .emergency .inner-emg p {
+    font-size: 11px;
+  }
+
+  main .contact .container .fav-emergency .fav .inner-p,
+  main .contact .container .fav-emergency .emergency .inner-p {
+    font-size: 14px;
+  }
+}
+
+@media screen and (min-width: 1400px) {
+}
